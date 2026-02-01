@@ -1,0 +1,28 @@
+{
+  "name": "@bagalobsta/heartbeat-library",
+  "version": "1.0.0",
+  "description": "Pre-built heartbeat tasks for OpenClaw agents. Email, weather, calendar, prices, news, etc.",
+  "main": "lib/index.js",
+  "scripts": {
+    "test": "echo 'ready'"
+  },
+  "keywords": [
+    "openclaw",
+    "heartbeat",
+    "tasks",
+    "automation",
+    "agent"
+  ],
+  "author": "Bagalobsta <bagalobsta@protonmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bagalobsta/heartbeat-library.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
